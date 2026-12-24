@@ -1,0 +1,26 @@
+{
+ "tier": "$10.0K", "revision": "0.1", "priced_on": "2026-12-24",
+ "ceiling_usd": 10000, "monthly_fraction": 0.3333333333, "sales_tax": 0.08,
+ "items": [
+  {"id":"trailer","name":"Titanium Cargo 5x8 enclosed trailer, ramp door","list":3150.00,"now":3150.00,"life_y":12,"src":"https://bosscargotrailers.com/product/titanium-cargo-5x8-single-axle-black-enclosed-cargo-trailer/"},
+  {"id":"cordless","name":"Milwaukee M18 FUEL 7-tool kit 3697-27","list":1249.00,"now":799.00,"life_y":5,"src":"https://www.ohiopowertool.com/milwaukee-tools-3697-27 ; https://eboltsupply.com/products/m18-fuel-7-tool-combo-kit"},
+  {"id":"miter","name":"DeWalt DWS780 12 in sliding miter saw","list":649.00,"now":449.00,"life_y":8,"src":"https://www.dealnews.com/products/De-Walt/De-Walt-12-Double-Bevel-Sliding-Compound-Miter-Saw/487075.html"},
+  {"id":"table","name":"DeWalt DWE7491RS 10 in table saw, rolling stand","list":699.00,"now":699.00,"life_y":8,"src":"https://www.basketprice.com/p/dewalt-table-saw-10-inch-with-foldable-rolling-table-saw-b00f2cgxgg"},
+  {"id":"vac","name":"Bosch VAC090AH HEPA dust extractor","list":649.00,"now":539.00,"life_y":7,"src":"https://www.popularwoodworking.com/toolreviews/dust-extractor-showdown/ ; https://protablesawreviews.com/best-shop-vac-for-dust-collection/"},
+  {"id":"ladder","name":"Werner MT-22IAAL 22 ft multi-position ladder, leveling","list":319.00,"now":299.00,"life_y":10,"src":"https://www.homedepot.com/p/Werner-22-ft-Reach-Aluminum-5-in-1-Multi-Position-Pro-Ladder-with-Built-in-Leveling-375-lb-Load-Capacity-Type-IAA-Duty-MT-22IAAL/325180097"},
+  {"id":"multi","name":"Milwaukee 2836-20 oscillating multi-tool","list":249.00,"now":201.78,"life_y":5,"src":"https://www.walmart.com/ip/Milwaukee-M18-18V-Fuel-Oscillating-Multi-Tool-Brushless-Cordless-Lithium-Ion-2836-20/525054612"}
+ ],
+ "allowances": [
+  ["Hand tools: levels, squares, pliers, wrenches, pry bars",420,8], ["Cordless finish nailer",250,6],
+  ["Drywall, tile and paint tools",240,3], ["Laser level, stud finder, moisture meter",180,6],
+  ["Plumbing hand tools, drain and toilet augers",160,8], ["Corded rotary hammer for masonry",150,8],
+  ["Two spare batteries",150,4], ["Blades, bits and abrasives",150,1],
+  ["Trailer shelves, tie-downs, hitch and door locks",150,10], ["Voltage testers, meter, wire tools",130,8],
+  ["Respirator, eye, ear and hand protection, hard hat",110,1], ["Extinguisher, first-aid kit",80,5],
+  ["Drop cloths, plastic sheeting, HEPA bags",70,1]
+ ],
+ "monthly_other": {"materials bought ahead for jobs (allowance)":900,"insurance: liability, commercial auto, tools":440,"fuel (allowance)":250,"screws, caulk, blades, bags (allowance)":150,"dump fees (allowance)":80,"maintenance and repairs (allowance)":60,"phone, invoicing, AGI assistant (allowance)":60,"battery charging (allowance)":10},
+ "insurance_src": "https://www.moneygeek.com/insurance/business/contractor/handyman/cost/",
+ "rate_usd_h": {"low":50,"high":80,"src":"https://www.housecallpro.com/resources/how-to-price-handyman-jobs/"},
+ "weight_lb": {"_note":"Trailer and table saw from sellers, miter saw from a review, kit is shipping weight; the rest are estimates to be weighed.","trailer_empty":1040,"payload_limit":1950,"load":{"table saw and stand":110,"miter saw":56,"cordless kit":41,"ladder":45,"extractor":35,"hand tools, cases and shelves":350,"materials for the day":300}}
+}

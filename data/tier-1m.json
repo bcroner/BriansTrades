@@ -1,0 +1,15 @@
+{"_note":"Sketch for the $1.00M level. Quoted rows have a source; the rest are allowances to be replaced by quotes.",
+ "ceiling_usd":1000000,"sales_tax":0.08,
+ "budget":[
+ ["Bobcat T66 compact track loader",83332,"quoted","https://www.sancoequipment.com/NEW-Inventory-2026-Bobcat-Compact-Track-Loader-Compact-Track-Loaders-T66-Sanco-Equipment-18494337"],
+ ["Bobcat E35 mini excavator",58197,"quoted","https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35"],
+ ["Attachments: auger, breaker, forks, buckets",40000,"allowance",""],
+ ["Four crew vans or trucks",240000,"allowance",""],
+ ["Dump truck, equipment trailer, dump trailer",130000,"allowance",""],
+ ["Scaffolding, shoring, fall protection",60000,"allowance",""],
+ ["Framing, roofing, concrete and drywall tools",70000,"allowance",""],
+ ["Electrical, plumbing and HVAC trade kits",60000,"allowance",""],
+ ["Total station, scanner, layout tools",35000,"allowance",""],
+ ["Design, estimating and scheduling computers",25000,"allowance",""],
+ ["Generators, compressors, pumps, lighting",35000,"allowance",""]
+ ]}
