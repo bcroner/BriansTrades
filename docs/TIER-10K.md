@@ -64,6 +64,8 @@ Totals come from [`data/tier-10k.json`](../data/tier-10k.json) and `python3 tool
 | Tile, fence, gate and deck-board repairs | Windows, new decks, remodels, additions |
 | One-story gutters | Asbestos, mold and lead removal |
 
+Steps, tools and prices for all 16 jobs: [GUIDES.md](GUIDES.md). Fence posts and gutters need about $150 of extra tools, bought from the first month's equipment money.
+
 ## 3. When a license is needed
 
 **California** lets an unlicensed person take a job only if **all** of these are true:

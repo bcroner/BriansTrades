@@ -18,6 +18,7 @@ Each price level costs 100 times the one before it and can do everything below i
 
 - [docs/SPEC.md](docs/SPEC.md): all five price levels, and the decisions still open
 - [docs/TIER-10K.md](docs/TIER-10K.md): the $10.0K handyman trailer, priced
+- [docs/GUIDES.md](docs/GUIDES.md): step-by-step guides and prices for its 16 jobs
 
 ## Run
 
@@ -28,6 +29,9 @@ python3 tools/tier.py                     # budget, month, trailer weight, upper
 python3 tools/job.py                      # every job and the level that takes it
 python3 tools/job.py faucet --price 300 --built 1995
 python3 tools/job.py drywall_patch --price 350 --built 1962 --inside 12
+python3 tools/quote.py                    # price range of the 16 handyman jobs
+python3 tools/quote.py faucet --hours 2 --materials 180 --built 1995
+python3 tools/guide.py                    # rebuild the guides page from data/guides.json
 python3 -m unittest discover -s tests
 ```
 

@@ -109,5 +109,5 @@ Construction accounted for about 1 in 5 US workplace deaths in 2023, and [38.5% 
 1. Settle section 10.
 2. Price a real cart for the $10.0K trailer and weigh it loaded.
 3. Do ten small jobs and record hours, materials and what was missing.
-4. Write step-by-step guides for the 16 level 1 jobs in [`data/jobs.json`](../data/jobs.json).
+4. Have a licensed tradesperson review the drafted [guides](GUIDES.md), then correct their hours and costs from the ten jobs.
 5. Get real quotes for the $1.00M list.

@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
-import job, tier
+import guide, job, quote, tier
 
 class Money(unittest.TestCase):
     d = tier.load()
@@ -40,5 +40,27 @@ class Gate(unittest.TestCase):
     def test_unknown_age_is_treated_as_old(self): self.assertFalse(self.go("drywall_patch", 300, inside=10))
     def test_window_always_counts(self): self.assertTrue(job.lead_reasons(self.j["window"], 1960))
     def test_every_level_has_jobs(self): self.assertEqual({v["level"] for v in self.j.values()}, {1, 2, 3, 4, 5})
+
+class Guides(unittest.TestCase):
+    g = quote.G["guides"]; kit = tier.load("kit.json"); d = tier.load()
+    def test_one_guide_per_level_1_job(self):
+        self.assertEqual(set(self.g), {k for k, v in quote.JOBS.items() if v["level"] == 1})
+    def test_every_tool_is_paid_for(self):
+        lines = {i["id"] for i in self.d["items"]} | {a[0] for a in self.d["allowances"]}
+        for t, line in self.kit["tools"].items():
+            self.assertTrue(line in lines or (line == "first_month" and t in self.kit["first_month"]), t)
+        for k, v in self.g.items():
+            for t in v["tools"]: self.assertIn(t, self.kit["tools"], k)
+    def test_first_month_can_afford_the_rest(self):
+        self.assertLess(sum(self.kit["first_month"].values()), tier.monthly(self.d)["left for new equipment"])
+    def test_guides_are_complete(self):
+        for k, v in self.g.items():
+            self.assertLessEqual(v["hours"][0], v["hours"][1]); self.assertLessEqual(v["materials"][0], v["materials"][1])
+            for f in ("before", "steps", "check", "stop", "tools", "supplies"): self.assertTrue(v[f], (k, f))
+    def test_page_matches_data(self):
+        with open(guide.PATH) as f: self.assertEqual(f.read(), guide.build())
+    def test_quote(self):
+        self.assertEqual(quote.price(0.5, 10, 50), 110)   # two-hour minimum
+        self.assertEqual(quote.price(3, 100, 65), 295)
 
 if __name__ == "__main__": unittest.main()
